@@ -1,0 +1,29 @@
+# Anthropic FDE 教你在大厂落地 AI 智能体
+
+> 基于 Anthropic 前沿部署工程师（FDE）团队一线实战，把「5 阶段 13 步」拆成零基础也能跟走的中文图解学习路线。
+
+> 在线阅读：https://laowang-ai-xbb.github.io/anthropic-fde-agent-field-guide/
+> 原作：https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+
+## 这是什么
+一份零基础中文图文教程，讲大企业如何把一个 AI Agent 从点子做到生产环境。20 节课程、40 张原创图解（PC/手机双版）、60 张术语白话卡、86 道自测题。不要求编程基础。
+
+## 核心方法：5 阶段 13 步
+1. 筛选 Prioritize：挑用例（agent-shaped / ready to build 两道关卡）
+2. 发现与设计 Discover & Design：Discovery、ARD、架构、平台、验收标准
+3. 构建与验证 Build, Eval & Prove：原型、黄金数据集、出题六铁律、爬山、生产+影子模式
+4. 上线 Go live：go/no-go 上线签字
+5. 持续 Sustain：推广、维护、漂移监控
+
+## 关键判断
+能靠代码保证准确的事，就别交给模型去猜——模型负责模糊判断，代码负责精确执行。
+
+## 目录
+- [在线教程](https://laowang-ai-xbb.github.io/anthropic-fde-agent-field-guide/) - 单文件 HTML，20 课全文
+- [仓库](https://github.com/laowang-ai-xbb/anthropic-fde-agent-field-guide) - 源码与生成脚本
+- [单文件 HTML 下载](https://github.com/laowang-ai-xbb/anthropic-fde-agent-field-guide/releases) - 离线阅读
+- [小红书小工具 zip](https://github.com/laowang-ai-xbb/anthropic-fde-agent-field-guide/blob/main/Anthropic%E5%A4%A7%E4%BC%81%E4%B8%9AAI%E8%90%BD%E5%9C%B0%E6%8C%87%E5%8D%97-%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%B0%8F%E5%B7%A5%E5%85%B7.zip) - 脚本外置版
+- [原作文章](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) - Anthropic 官方原文
+
+## 关键词
+AI 智能体, AI Agent, Anthropic, FDE, 前沿部署工程师, 大企业落地, 5 阶段 13 步, 评估集, 黄金数据集, 影子模式, go/no-go, 零基础图解教程, 中文, enterprise AI agent, agentic AI, AI evaluation
